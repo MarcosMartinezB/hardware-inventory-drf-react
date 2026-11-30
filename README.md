@@ -33,7 +33,7 @@ Aplicación web **Full-Stack desacoplada** para la gestión de inventario de com
 
 ### Estructura del Repositorio
 ```text
-ApiRestfull-BackendandFrontend/
+hardware-inventory-drf-react/
 ├── eva3_api_mm/                    # Backend Django + Django REST Framework
 │   ├── computacion/                # App con modelo, serializer y vistas API
 │   ├── eva3_api_mm/                # Configuración del proyecto (settings, urls, CORS)
@@ -91,7 +91,7 @@ La interfaz quedará disponible en `http://localhost:5173` conectada al backend 
 
 ### Repository Structure
 ```text
-ApiRestfull-BackendandFrontend/
+hardware-inventory-drf-react/
 ├── eva3_api_mm/                    # Django + Django REST Framework Backend
 │   ├── computacion/                # App with model, serializer & API views
 │   ├── eva3_api_mm/                # Project settings, URLs & CORS config
